@@ -1,0 +1,254 @@
+@import "tailwindccs";
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.main{
+    height: 100vh;
+    width: 100%;
+    /* background-color:  rgb(38, 244, 38); */
+}
+.whatsapp{
+    margin-top: -14px;
+    height: 5%;
+    width: 100%;
+      background-color: rgba(250, 235, 215, 0.326);
+}
+.container{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    /* background-color:blueviolet; */
+}
+.left{
+    height: 100%;
+    width: 5%;
+    /* background-color: beige; */
+    /* margin-top: -1%; */
+    background-color: rgba(250, 235, 215, 0.326);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.mid{
+    height: 100%;
+    width: 22%;
+    
+}
+.right{
+    height: 100%;
+    width: 73%;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    line-height: 3%;
+    background-color: rgba(250, 235, 215, 0.192);
+}
+.right i{
+    font-size: xx-large;
+    color: light greenyellow;
+}
+
+.whatsapp i{
+color: greenyellow;
+font-weight: 900;
+}
+.whatsapp h3{
+    margin-left: 10px;
+    
+}
+
+.kichwa{
+    height: 30%;
+    width: 100%;
+    /* background-color: azure; */
+    
+}
+.kichwa i{
+    display: flex;
+    /* align-items: center; */
+    flex-direction: column;
+    /* margin-top: 40px; */
+margin-left: 20px;
+
+}
+.kati{
+    height: 25%;
+    width: 100%;
+    /* background-color: red; */
+}
+.chini{
+    height: 40%;
+    width: 100%;
+    /* background-color: orange; */
+    position: relative;
+    margin-bottom: 20px;
+}
+.chini i{
+    display: flex;
+    /* align-items: center; */
+    flex-direction: column;
+    margin-top: 25px;
+margin-left: 20px;
+
+
+}
+
+
+.top{
+    height: 100%;
+    width: 100%;
+    /* background-color:yellow; */
+}
+.toptop{
+    height: 15%;
+    width: 100%;
+    /* background-color: aqua; */
+    display: flex;
+    /* background-color: blueviolet; */
+}
+.toop{
+    height: 10%;
+    width: 100%;
+    /* background-color: purple; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.sheet{
+    height: 70%;
+    width: 100%;
+    /* background-color: aquamarine; */
+    margin-left: 5px;
+}
+
+.first{
+    height: 10%;
+    width: 100%;
+    display: flex;
+}
+.first img{
+    height: 100%;
+    width: 14%;
+    border-radius: 100%;
+}
+.second {
+height: 10%;
+    width: 100%;
+    display: flex;
+}
+.second img{
+    height: 100%;
+    width: 14%;
+    border-radius: 100%;
+}
+.third{
+height: 10%;
+    width: 100%;
+    display: flex;
+}
+.third img{
+    height: 100%;
+    width: 14%;
+    border-radius: 100%;
+}
+.fouth{
+height: 10%;
+    width: 100%;
+    display: flex;
+}
+.fouth img{
+     height: 100%;
+    width: 14%;
+    border-radius: 100%;
+}
+.fith{
+height: 10%;
+    width: 100%;
+    display: flex;
+}
+.fith img{
+    height: 100%;
+    width: 14%;
+    border-radius: 100%; 
+}
+.sixth{
+height: 10%;
+    width: 100%;
+    display: flex;
+}
+.sixth img{
+    height: 100%;
+    width: 14%;
+    border-radius: 100%; 
+}
+.seventh{
+height: 10%;
+    width: 100%;
+    display: flex;
+}
+.eighth{
+    height: 10%;
+    width: 100%;
+    display: flex;
+}
+.nineth{
+height: 8%;
+    width: 100%;
+    display: flex;
+}
+.tenth{
+height: 6%;
+    width: 100%;
+    display: flex;
+}
+.eleventh{
+height: 10%;
+    width: 100%;
+    display: flex;
+}
+.twelveth{
+height: 10%;
+    width: 100%;
+    display: flex;
+}
+
+
+
+.topleft{
+    height: 100%;
+    width: 50%;
+    /* background-color: aliceblue; */
+}
+.topleft h1{
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+.topright{
+     height: 100%;
+    width: 50%;
+    /* background-color: red; */
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-right: 20px;
+}
+.topright i{
+    margin-right: 10px;
+}
+.toop input{
+height: 80%;
+width: 90%;
+border-bottom: 3px solid gray;
+font-size: 130%;
+border: none;
+}
